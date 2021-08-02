@@ -4,7 +4,7 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 
 ## Daftar Modul dan Materi 
 
-### Pertemuan 1 
+### [Pertemuan 1](#Pertemuan-1)
 
 * Pengenalan Bahasa C++
 * Struktur Program
@@ -13,6 +13,6 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 * Operator
 * Contoh Soal
 
-### Pertemuan 2
+### [Pertemuan 2](#Pertemuan-2)
 
-### Pertemuan 3
+### [Pertemuan 3](#Pertemuan-3)
