@@ -15,4 +15,14 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 
 ### [Pertemuan 2](../Pertemuan-2)
 
+* Array
+* String 
+* For dan If Condition
+* Contoh Soal
+
 ### [Pertemuan 3](../Pertemuan-3)
+
+* Fungsi
+* Rekursi
+* Struct
+* Contoh Soal
