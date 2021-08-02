@@ -6,6 +6,13 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 
 ### Pertemuan 1 
 
+* Pengenalan Bahasa C++
+* Struktur Program
+* Tipe Data dan Variabel Scope
+* Input dan Output
+* Operator
+* Contoh Soal
+
 ### Pertemuan 2
 
 ### Pertemuan 3
