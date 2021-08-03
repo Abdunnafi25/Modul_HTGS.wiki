@@ -6,11 +6,11 @@
 * [Contoh Soal](https://github.com/Abdunnafi25/Modul-HGTS-02#contoh-soal)
 
 ## Array
-## Pengenalan Array
+# Pengenalan Array
 
 Array merupakan jenis struktur data yang menampung elemen betipe data sama secara sekuensial dengan ukuran (kapasitas) yang tetap (_fixed-size_). Bayangkanlah sebuah array sebagai sekumpulan elemen sejenis yang disusun secara berurutan pada satu _identifier_ (nama).
 
-## Deklarasi Array
+# Deklarasi Array
 
 Array juga sama seperti variabel, perlu dideklarasikan terlebih dahulu sebelum bisa digunakan. Deklarasi array sama seperti variabel, hanya saja saat pendeklarasiannya perlu dituliskan ukurannya.
 
@@ -18,7 +18,7 @@ Array juga sama seperti variabel, perlu dideklarasikan terlebih dahulu sebelum b
 tipe_data identifier_array[size];
 ```
 
-## Inisialisasi Array
+# Inisialisasi Array
 
 Kita juga bisa menginisialisasi elemen-elemen pada array setelah dideklarasikan. Sintaksnya adalah seperti berikut.
 
@@ -26,7 +26,7 @@ Kita juga bisa menginisialisasi elemen-elemen pada array setelah dideklarasikan.
 tipe_data identifier_array[size] = {elem1, elem2, elem3, ....}
 ```
 
-## Mengakses Array
+# Mengakses Array
 
 Seperti yang telah dijelaskan sebelumnya, array disimpan secara sekuensial (pada blok memori secara berurutan). Lalu bagaimana kita mengakses tiap elemennya? Pengaksesan elemen pada array dilakukan dengan menuliskan _identifier_ array-nya lalu digabung dengan menggunakan operator subscript `[]` dengan menyertakan indeks didalamnya.
 
@@ -94,9 +94,9 @@ int main ()
 
 }
 ```
-## Dimensi Array
+# Dimensi Array
 
-### Array Satu Dimensi
+## Array Satu Dimensi
 
 Sebuah array dikatan berdimensi satu apabila tiap elemennya hanya menyimpan satu data/objek. Contoh-contoh pada penjelasan sebelumnya merupakan array satu dimensi.
 
