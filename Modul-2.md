@@ -145,13 +145,13 @@ Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai keb
 
 ## Pengenalan String
 
-Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null (`'\0'`).
+Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C++, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null (`'\0'`).
 
-Misalkan string `"Dasar"`, pada bahasa C direpresentasikan sebagai kumpulan karakter `'D'`, `'a'`, `'s'`, `'a'`, `'r'`, dan `'\0'`.
+Misalkan string `"Dasar"`, pada bahasa C++ direpresentasikan sebagai kumpulan karakter `'D'`, `'a'`, `'s'`, `'a'`, `'r'`, dan `'\0'`.
 
 ## Representasi String
 
-Pada bahasa C, string direpresentasikan oleh array bertipe `char`.
+Pada bahasa C++, string direpresentasikan oleh array bertipe `char`.
 Contoh pendeklarasian string:
 ```c
 #include <iostream>
@@ -167,7 +167,7 @@ int main ()
 Contoh di atas akan mendeklarasikan string bernama str dengan kapasitas 5 karakter, di mana `str[0] = 'H'`, `str[1] = 'a'`, `str[2] = 'l'`, `str[3] = 'o'`, dan `str[4] = '\0'`.
 Perhatikan bahwa str[4] berisi karakter '\0' (null character), walaupun dalam literal string di atas tidak ada karakter tersebut. 
 
-Dalam bahasa C, karakter null digunakan untuk menandakan akhir dari sebuah string.
+Dalam bahasa C++, karakter null digunakan untuk menandakan akhir dari sebuah string.
 
 Contoh pendeklarasian string (2):
 ```c
@@ -225,10 +225,10 @@ String yang dibaca dengan mengunakan `scanf` atau `gets` akan secara otomatis me
 
 ## Fungsi-Fungsi String
 
-Dalam bahasa pemrograman C, terdapat library yang dibuat dengan tujuan memudahkan pengguna dalam mengolah string. Library tersebut tersimpan dalam `<string.h>`, oleh karena itu, untuk mengakses library ini, diperlukan tambahan preprocessor, yaitu:
+Dalam bahasa pemrograman C++, terdapat library yang dibuat dengan tujuan memudahkan pengguna dalam mengolah string. Library tersebut tersimpan dalam `<string>`, oleh karena itu, untuk mengakses library ini, diperlukan tambahan preprocessor, yaitu:
 
 ```c
-#include <string.h>
+#include <string>
 ```
 
 Berikut adalah fungsi-fungsi yang dibagi berdasarkan kegunaannya dalam mengolah sebuah string (diambil dari www.cplusplus.com):
@@ -270,7 +270,7 @@ Fungsi strcpy digunakan untuk melakukan **copy** dari sebuah string ke string la
 Contoh penggunaan dalam kode program:
 ```c
 #include <iostream>
-#include <string.h>
+#include <string>
 using namespace std;
 
 int main () {
@@ -297,7 +297,7 @@ Contoh penggunaan dalam kode program:
 
 ```c
 #include <iostream>
-#include <string.h>
+#include <string>
 using namespace std;
 
 
@@ -329,7 +329,7 @@ Fungsi `strcmp` digunakan untuk melakukan **pembandingan** sebuah string dengan 
 Berikut adalah contoh penggunaan fungsi ini dalam kode progam:
 ```c
 #include <iostream>
-#include <string.h>
+#include <string>
 using namespace std;
 
 int main () {
@@ -356,7 +356,7 @@ size_t strlen ( const char * str );
 Fungsi `strlen` digunakan untuk mengetahui **panjang** dari sebuah string.
 ```c
 #include <iostream>
-#include <string.h>
+#include <string>
 using namespace std;
 
 int main () {
