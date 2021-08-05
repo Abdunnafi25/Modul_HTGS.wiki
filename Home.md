@@ -21,7 +21,6 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 ### [Modul 2](./Modul-2)
 * Array
 * String 
-* Contoh Soal
 
 
 ## **Pertemuan 3**
@@ -29,4 +28,3 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 * Fungsi
 * Rekursi
 * Struct
-* Contoh Soal
