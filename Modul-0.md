@@ -7,6 +7,8 @@
 * [Operator](https://github.com/Abdunnafi25/Modul-HGTS-01#operator)
 * [Contoh Soal](https://github.com/Abdunnafi25/Modul-HGTS-01#contoh-soal)
 
+***
+
 ## Pengelan Bahasa C++
 Bahasa Pemrograman C++ adalah bahasa pemrograman komputer yang bisa dipakai untuk membuat berbagai aplikasi (_general-purpose programming language_), dan merupakan pengembangan dari bahasa pemrograman C. Karena termasuk _general-purpose programming language_, bahasa pemrograman C++ bisa dipakai untuk membuat aplikasi desktop seperti antivirus, software pengolah gambar (image processing), aplikasi pengolah kata (word processing), hingga untuk membuat compiler bahasa pemrograman lain.
 
