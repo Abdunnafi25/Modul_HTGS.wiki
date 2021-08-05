@@ -7,6 +7,8 @@
     + [Switch-Case](#percabangan-switch-case)
 - [Soal Latihan](#soal-latihan)
 
+***
+
 # Percabangan
 Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa C ada 4, yaitu `if`, `if-else`, `if-else if`, dan `switch`.
 
