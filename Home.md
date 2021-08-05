@@ -21,7 +21,6 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 ### [Modul 2](./Modul-2)
 * Array
 * String 
-* For dan If Condition
 * Contoh Soal
 
 
