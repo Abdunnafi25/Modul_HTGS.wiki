@@ -11,7 +11,10 @@ Modul ini disusun oleh tim Materi HMTC Goes To School 2021
 * Tipe Data dan Variabel Scope
 * Input dan Output
 * Operator
-* Contoh Soal
+
+### [Modul 1](./Modul-1)
+* Percabangan
+* Perulangan
 
 
 ## **Pertemuan 2**
