@@ -122,7 +122,8 @@ Saat menemui *statement* `return` pada fungsi, maka fungsi tersebut akan berhent
 Misal kita ingin mendapatkan hasil dari penjumlahan dua bilangan menggunakan fungsi bernama `jumlah()`.
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
  
 int jumlah(int a, int b);
  
@@ -157,7 +158,8 @@ Gambar diatas juga merupakan salah satu representasi definisi dari rekursi. Di d
 Perhatikan contoh program di bawah:
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
  
 void rekursi(int n)
 {
@@ -196,7 +198,8 @@ Dengan *base case*-nya adalah:
 Dapat diperhatikan bahwa *base case* dari fungsi `power(a, m)` adalah ketika `power(a, 0)` yang menghasilkan 1. Ketika sudah mencapai *base case*, maka tidak perlu melakukan pemanggilan fungsi itu lagi.
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
  
 int power(int a, int m)
 {
