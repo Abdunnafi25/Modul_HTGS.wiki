@@ -41,7 +41,8 @@ Pada kasus ini terdapat kondisi
 - **Jika bahan bakar kurang dari 10 liter** maka nyalakan lampu indikator.
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 int main()
 {
     int gasoline = 0;
@@ -87,7 +88,9 @@ Sehingga dari kasus tersebut, didapat dua alternatif kondisi.
 - **Apabila ia tidak hadir, maka muncul X**
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
+
 #define DATANG 1
 
 int main()
@@ -169,7 +172,7 @@ int main()
 {
     char platNomor;
     printf("Masukkan huruf awal plat nomor anda: ");
-    scanf("%c", &platNomor);
+    cin>>platNomor ;
 
     switch(platNomor)
     {
@@ -221,7 +224,8 @@ Cara kerja perulangan `while` mirip dengan `if`. Jika pada **if** potongan kode 
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
@@ -259,7 +263,8 @@ Cara kerja dari perulangan `do – while` mirip dengan perulangan `while`. Hanya
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 int main()
 {
     int num = 0;
@@ -294,7 +299,8 @@ Cara kerjanya adalah sebagai berikut:
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 int main()
 {
     int i;
@@ -339,7 +345,8 @@ Perintah `break` digunakan untuk **menghentikan** perulangan (secara paksa). Apa
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
@@ -362,7 +369,8 @@ Kebalikan dari perintah break, perintah `continue` digunakan untuk **melanjutkan
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
@@ -383,7 +391,8 @@ int main()
 Infinite loop adalah kasus di mana perulangan tidak akan pernah berhenti. Hal ini terjadi karena perulangan tidak akan pernah menemui kondisi yang membuatnya berhenti. Contoh di bawah akan menghasilkan infinite loop.
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
