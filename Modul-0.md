@@ -107,7 +107,7 @@ Sebenarnya setiap program komputer hanya terdiri dari 3 bagian saja, yaitu:
 - Output : Informasi yang diperoleh program ketika proses sudah selesai dijalankan dan ditampilkan ke layar.
 
 ### Input
-Untuk menerima suatu input, fungsi yang dapat digunakan adalah `cin` atau fungsi dari bahasa C, yaitu `scanf`. Cara menggunakan:
+Untuk menerima suatu input, fungsi yang dapat digunakan adalah `cin` atau fungsi dari bahasa C++, yaitu `scanf`. Cara menggunakan:
 ```c++
 string nama;
 int umur;
@@ -118,7 +118,7 @@ scanf("%s %d", nama, &umur);  // cara 2
 ```
 Perbedaan antara keduanya adalah bahwa penggunaan `cin` tidak memerlukan format dari variabel, sedangkan pada `scanf` harus. `cin` dipisahkan dengan `>>` untuk menginput variabel yang berbeda.
 
-Macam-macam format dalam bahasa C yang umum digunakan (dasar):
+Macam-macam format dalam bahasa C++ yang umum digunakan (dasar):
 - %s : untuk string/teks/kumpulan karakter
 - %d, %i : untuk bilangan bulat/integer;
 - %c : untuk sebuah karakter
