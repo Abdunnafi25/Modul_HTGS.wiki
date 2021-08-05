@@ -6,7 +6,6 @@
     + [If-Else](#percabangan-if-else)
     + [If-Else if](#percabangan-if-elseif)
     + [Switch-Case](#percabangan-switch-case)
-    + [Operator Kondisional ( ? : )](#operator-kondisional--)
 - [Soal Latihan](#soal-latihan)
 
 # Control Flow
@@ -196,48 +195,5 @@ int main()
 
 Dalam contoh di atas, **ekspresi** yang digunakan adalah **PlatNomor**, di mana **case-case** nya adalah, huruf plat nomor tersebut, L, B, D, N, dan sebagainya.
 
-## Operator Kondisional (` ? : `)
-
-Operator kondisional mempunyai bentuk sintaks sebagai berikut:
-
-```
-(ekspresi/kondisi) ? (ekspresi jika TRUE) : (ekspresi jika FALSE);
-```
-
-Operator kondisional adalah satu-satunya operator ternary dalam bahasa C. Operator kondisional bertingkah seperti layaknya percabangan `if - else`. Ekspresi/kondisi yang akan dievaluasi diletakkan sebelum tanda tanya (`?`). Apabila menghasilkan **TRUE**, maka program akan mengeksekusi bagian di **kiri** tanda titik dua. Jika **FALSE**, akan mengeksekusi bagian di **kanan** tanda titik dua.
-
-Contoh:
-
-```c
-#include <stdio.h>
-
-int main()
-{
-    int mark;
-    
-    scanf("%d", &mark);
-    printf(mark >= 75 ? "Lulus\n" : "Tidak Lulus\n");
-    return 0;
-}
-```
-
-Program di atas ekuivalen dengan:
-
-```c
-#include <stdio.h>
-
-int main()
-{
-    int mark;
-    
-    scanf("%d", &mark);
-    if (mark >= 75) {
-        printf("Lulus\n");
-    } else {
-        printf("Tidak Lulus\n");
-    }
-    return 0;
-}
-```
 
 # Soal Latihan
