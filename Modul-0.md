@@ -220,8 +220,6 @@ Macam-macam:
 - (|=) : _assignment_ dan _bitwise_ OR
 - (^=) : _assignment_ dan _bitwise_ XOR
 
-## Contoh Soal
-
 
 ## Referensi
 https://www.duniailkom.com/tutorial-belajar-c-plus-plus-pengertian-bahasa-pemrograman-c-plus-plus/
