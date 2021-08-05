@@ -1,15 +1,11 @@
 ## Daftar Isi
 
-- [Control Flow](#control-flow)
 - [Percabangan](#percabangan)
     + [If](#percabangan-if)
     + [If-Else](#percabangan-if-else)
     + [If-Else if](#percabangan-if-elseif)
     + [Switch-Case](#percabangan-switch-case)
 - [Soal Latihan](#soal-latihan)
-
-# Control Flow
-Control Flow adalah cara kita mengatur jalan penyataan, instruksi, dan pemanggilan fungsi  suatu program. Tanpa control flow, program kita hanya bergerak dari atas ke bawah saja (**sequential**). Control flow bahasa C ada 2, yaitu percabangan (**selection**) dan perulangan (**repetition**). Di Modul ini, kita akan memfokuskan pembahasan di percabangan terlebih dahulu.
 
 # Percabangan
 Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa C ada 4, yaitu `if`, `if-else`, `if-else if`, dan `switch`.
