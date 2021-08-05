@@ -15,7 +15,7 @@
 ***
 
 # Percabangan
-Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa C ada 4, yaitu `if`, `if-else`, `if-else if`, dan `switch`.
+Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa C++ ada 4, yaitu `if`, `if-else`, `if-else if`, dan `switch`.
 
 ## Percabangan If
 
@@ -166,7 +166,8 @@ Setiap blok, case harus ditambahkan statement **``break``**, karena apabila tida
 Contoh
 
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main()
 {
@@ -203,7 +204,7 @@ Dalam contoh di atas, **ekspresi** yang digunakan adalah **PlatNomor**, di mana 
 
 # Perulangan
 
-Perulangan atau _looping_ memungkinkan kita untuk mengeksekusi potongan kode berulang-ulang hingga mencapai suatu kondisi. Ada 3 jenis perulangan dalam bahasa C, yaitu `while`, `do - while`, dan `for`.
+Perulangan atau _looping_ memungkinkan kita untuk mengeksekusi potongan kode berulang-ulang hingga mencapai suatu kondisi. Ada 3 jenis perulangan dalam bahasa C++, yaitu `while`, `do - while`, dan `for`.
 
 ## Perulangan While
 
