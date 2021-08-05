@@ -154,7 +154,8 @@ Misalkan string `"Dasar"`, pada bahasa C direpresentasikan sebagai kumpulan kara
 Pada bahasa C, string direpresentasikan oleh array bertipe `char`.
 Contoh pendeklarasian string:
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main () 
 {  
@@ -186,7 +187,8 @@ Untuk menerima input string dari user, kita dapat menggunakan `scanf` atau `gets
 
 Contoh source code penggunaan `scanf` untuk membaca string:
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main () {
   
@@ -203,7 +205,8 @@ int main () {
 
 Contoh penggunaan `gets` untuk membaca string:
 ```c
-#include <stdio.h>
+#include <iostream>
+using namespace std;
 
 int main () {
   
@@ -266,8 +269,9 @@ char * strcpy ( char * destination, const char * source );
 Fungsi strcpy digunakan untuk melakukan **copy** dari sebuah string ke string lainnya. 
 Contoh penggunaan dalam kode program:
 ```c
-#include <stdio.h>
+#include <iostream>
 #include <string.h>
+using namespace std;
 
 int main () {
   
@@ -292,8 +296,10 @@ Fungsi strcat digunakan untuk melakukan penempelan sebuah string pada **akhir** 
 Contoh penggunaan dalam kode program:
 
 ```c
-#include <stdio.h>
+#include <iostream>
 #include <string.h>
+using namespace std;
+
 
 int main () {
   
@@ -322,8 +328,9 @@ Fungsi `strcmp` digunakan untuk melakukan **pembandingan** sebuah string dengan 
 
 Berikut adalah contoh penggunaan fungsi ini dalam kode progam:
 ```c
-#include <stdio.h>
+#include <iostream>
 #include <string.h>
+using namespace std;
 
 int main () {
   
@@ -348,8 +355,9 @@ size_t strlen ( const char * str );
 ```
 Fungsi `strlen` digunakan untuk mengetahui **panjang** dari sebuah string.
 ```c
-#include <stdio.h>
+#include <iostream>
 #include <string.h>
+using namespace std;
 
 int main () {
   
@@ -361,10 +369,5 @@ int main () {
 
 }
 ```
-
-
-## For dan If Condition
-
-
 
 ## Contoh Soal
