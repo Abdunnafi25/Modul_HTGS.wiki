@@ -371,3 +371,126 @@ int main () {
 ```
 
 ## Contoh Soal
+### 1. Tidak Sama
+
+<h3>Deskripsi</h3>
+
+<p>
+    Samel adalah seseorang hypebeast. Karena sudah bosan membeli, akhirnya ia mencoba berjualan. 
+    Ketika ingin membuka toko, Samel tidak ingin ada huruf yang berulang pada merk 
+    dagangannya. Jadi bantulah Samel agar tidak ada huruf yang sama pada merk dagangnya. 
+</p>
+
+<h3>Format Masukan</h3>
+
+<p>
+    Baris pertama berisi bilangan T di mana T adalah banyaknya inputan yang akan dimasukkan di baris 
+    berikutnya. Baris berikutnya berisi inputan string sebanyak N karakter.
+</p>
+
+<h3>Format Keluaran</h3>
+
+<p>
+    String dari inputan di mana karakternya tidak ada yang lebih dari satu kali.
+</p>
+
+<h3>Contoh Masukan</h3>
+
+<pre>
+    abcda 
+    volcom 
+    reebok 
+</pre>
+
+<h3>Contoh Keluaran</h3>
+
+<pre>
+    abcd 
+    volcm 
+    rebok 
+</pre>
+
+<h3>Penjelasan</h3>
+
+<p>
+    Output hanya mengambil karakter sebanyak satu kali. Jika karakter tersebut sudah ada, maka tidak 
+    akan diambil. Contoh pada test case pertama yang mana huruf a sudah ada di awal jadi hasil 
+    outputnya hanya abcd. 
+</p>
+
+<h3>Batasan</h3>
+
+<ul>
+    <li>
+        1 ≤ T ≤ 20
+    </li>
+    <li>
+        1 ≤ N ≤ 100
+    </li>
+</ul>
+
+### 2. Operasi String (TOKI)
+
+<h3>Deskripsi</h3>
+
+<p>
+    Anda diberikan empat buah string yang kita beri nama S1, S2, S3, dan S4. 
+    Misalnya Anda mendapat masukan seperti ini:
+</p>
+
+<pre>
+    abcdehalofghi
+    bcd
+    halo
+    semua
+</pre>
+
+<p>
+    Dijamin bahwa string S1 mengandung sebuah string S2 di dalamnya. 
+    Buang string S2 yang ditemukan pada string S1 (dijamin ada, dan hanya satu). 
+    Kemudian, sisipkan string S4 pada posisi setelah string S3 yang ditemukan pada string hasil operasi sebelumnya (dijamin ada, dan hanya satu). 
+    Jadi pada contoh di atas, <code>abcdehalofghi</code> diubah menjadi <code>aehalofghi</code>, lalu menjadi <code>aehalosemuafghi</code>. 
+    Keluarkan string hasil akhir, yang pada contoh ini adalah <code>aehalosemuafghi</code>.
+</p>
+
+<h3>Format Masukan</h3>
+
+<p>
+    Empat buah baris, masing-masing berisi S1, S2, S3, dan S4.
+</p>
+
+<h3>Format Keluaran</h3>
+
+<p>
+    Sebuah baris berisi string hasil akhir semua operasi.
+</p>
+
+<h3>Contoh Masukan</h3>
+
+<pre>
+    abcdehalofghi
+    bcd
+    halo
+    semua
+</pre>
+
+<h3>Contoh Keluaran</h3>
+
+<pre>
+    aehalosemuafghi
+</pre>
+
+<h3>Batasan</h3>
+
+<ul>
+    <li>
+        String S1, S2, S3, dan S4 terdiri atas karakter-karakter 
+        <code>a</code>
+        - 
+        <code>z</code>
+        .
+    </li>
+    <li>
+        String S1, S2, S3, dan S4 terdiri atas 1 sampai dengan 100 karakter, inklusif.
+    </li>
+</ul>
