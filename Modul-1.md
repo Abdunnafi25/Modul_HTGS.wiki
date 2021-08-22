@@ -405,3 +405,131 @@ int main()
 ```
 
 # Soal Latihan
+## Soal 1
+Karena maraknya ganjil genap di Jakarta, maka Budi yang gabut berusaha mencari tau manakah bilangan yang lebih besar diantara ganjil dan genap.
+
+### Input Format
+Baris pertama berisi angka ~T~ dimana ~T~ adalah banyaknya angka yang akan dimasukkan di baris berikutnya. Baris berikutnya berisi inputan bilangan ~N~.
+
+### Output Format
+Ketika bilangan genap, maka dijumlahkan. Jika ganjil, maka dikurangi.
+
+### Sample Input
+```c
+5
+1 2 3 4 5
+```
+
+```c
+4
+5 2 6 1
+```
+### Sample Output
+```c
+-3
+```
+```c
+2
+```
+### Explanation
+Test case pertama :
+
+`(2+4)+(-1-3-5) = -3`
+
+Test case kedua :
+
+`(2+6)+(-1-5) = 2`
+
+### Constraints
+_1 ≤ T, N ≤ X_
+
+## Soal 2
+Pada saat liburan musim panas, perusahaan Es Krim Schematics mengadakan promosi Es Krim besar-besaran dengan mengedarkan Es Krim dengan 2 pesawat Jet (Jet A dan Jet B) ke wilayah tertentu.
+
+Karena rencana promosi dilakukan secara dadakan dan manager Schematics yang bekerja dengan sembrono, manager lupa memesan bahan bakar untuk pesawat Jet mereka sehingga mengharuskan untuk memesan bahan bakar secara bertahap.
+
+Jet A dan Jet B akan ditugaskan untuk mengedarkan ke wilayah yang jaraknya **tidak mencapai** ~X~ km.
+
+Untuk Jet A, bahan bakar hanya cukup untuk mengedarkan ~a~ km lebih jauh daripada hari sebelumnya,
+
+Sedangkan untuk Jet B, bahan bakar hanya cukup untuk mengedarkan ~b~ km lebih jauh daripada hari sebelumnya.
+
+Apabila jarak pengedaran Es Krim oleh Jet A dan Jet B sama, demi menghemat bahan bakar, hanyalah salah satu pesawat yang berangkat pada hari yang ditentukan. 
+
+Manager Schematics yang lalai ini meminta bantuan kalian sebagai Programmer untuk menghitung jarak tempuh total dari pesawat Jet A dan Jet B sehingga Manager Schematics dapat memprediksi cost yang dibutuhkan pada saat promosi dilakukan.
+
+### Input Format
+Terdapat 1 baris input yang terdiri dari 3 integer ~(a, b, X)~
+
+`a b X`
+
+### Output Format
+Print jarak tempuh total dari pesawat Jet A dan Jet B
+
+### Sample Input
+```
+3 5 11
+```
+```
+5 10 16
+```
+### Sample Output
+```
+33
+```
+```
+30
+```
+
+### Explanation
+#### Input Pertama
+
+Batas tempuh Jet A dan Jet B adalah 11 km
+
+Jarak tempuh Jet A per harinya,
+
+Hari ke - 1 : 3 km
+
+Hari ke - 2 : 6 km
+
+Hari ke - 3 : 9 km (dan berhenti karena tidak boleh mencapai 11 km)
+
+Total A -> 3 + 6 + 9 = 18 km
+
+Jarak tempuh Jet B per harinya,
+
+Hari ke - 1 : 5 km
+
+Hari ke - 2 : 10 km (dan berhenti karena tidak boleh mencapai 11 km)
+
+Total B -> 5 + 10 = 15 km
+
+Total akhir -> Total A + Total B = 33 km
+
+ 
+
+#### Input Kedua
+
+Batas tempuh : 16 km
+
+Jarak tempuh Jet A per harinya,
+
+Hari ke - 1 : 5 km
+
+Hari ke - 2 : 10 km (Jet A memberi kesempatan pada Jet B mengedarkan Es Krim untuk menghemat bahan bakar)
+
+Hari ke - 3 : 15 km (dan berhenti karena tidak boleh mencapai 16 km)
+
+Total A -> 5 + 15 = 20 km
+
+Jarak tempuh Jet B per harinya,
+
+Hari ke - 1 : 10 km (dan berhenti karena tidak boleh mencapai 16 km)
+
+Total B -> 10 km
+
+Total akhir -> Total A + Total B = 30 km
+
+### Constraints
+_1 ≤ a, b ≤ X_\
+_1 ≤ X ≤ 1000_
