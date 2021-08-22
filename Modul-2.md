@@ -2,7 +2,7 @@
 
 * [Array](https://github.com/Abdunnafi25/Modul_HTGS/wiki/Modul-2)
 * [String](https://github.com/Abdunnafi25/Modul_HTGS/wiki/Modul-2)
-* [Contoh Soal](https://github.com/Abdunnafi25/Modul-HGTS-02#contoh-soal)
+* [Contoh Soal]()
 
 ***
 
