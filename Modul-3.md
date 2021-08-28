@@ -360,6 +360,8 @@ int main()
 
 
 ## Contoh Soal
+
+### 1. Fungsi Komposisi
 <h3>Deskripsi</h3>
 
 <p>
@@ -393,12 +395,12 @@ Terdapat sebuah fungsi f(x) = |Ax + B|. Di sini, |x| artinya nilai absolut dari 
 <h3>Penjelasan</h3>
 
 <p>
-A = 1
-B = 1
-K = 2
-x = 1
-maka, fungsinya f(x) = |x + 1|
-nilai yang perlu dicari f(f(1)) = f(2) =** 3**
+A = 1 <br></br>
+B = 1 <br></br>
+K = 2 <br></br>
+x = 1 <br></br>
+maka, fungsinya f(x) = |x + 1| <br></br>
+nilai yang perlu dicari f(f(1)) = f(2) =** 3** 
 </p>
 
 <h3>Batasan</h3>
