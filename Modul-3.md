@@ -360,3 +360,54 @@ int main()
 
 
 ## Contoh Soal
+<h3>Deskripsi</h3>
+
+<p>
+Terdapat sebuah fungsi f(x) = |Ax + B|. Di sini, |x| artinya nilai absolut dari x. Lalu terdapat sebuah bilangan K, selanjutnya kalian diminta untuk mengaplikasikan fungsi f pada x sebanyak K kali. Sebagai contoh, jika K = 3, maka kalian perlu menghitung hasil dari f(f(f(x))).
+</p>
+
+<h3>Format Masukan</h3>
+
+<p>
+    Sebuah baris berisi empat buah bilangan bulat A, B, K, dan x.
+</p>
+
+<h3>Format Keluaran</h3>
+
+<p>
+    Sebuah baris sebuah bilangan bulat yaitu hasil dari aplikasi fungsi sesuai deskripsi.
+</p>
+
+<h3>Contoh Masukan</h3>
+
+<pre>
+    1 1 1 1
+</pre>
+
+<h3>Contoh Keluaran</h3>
+
+<pre>
+    3
+</pre>
+
+<h3>Penjelasan</h3>
+
+<p>
+A = 1
+B = 1
+K = 2
+x = 1
+maka, fungsinya f(x) = |x + 1|
+nilai yang perlu dicari f(f(1)) = f(2) =** 3**
+</p>
+
+<h3>Batasan</h3>
+
+<ul>
+    <li>
+        −5 ≤ A, B, x ≤ 5
+    </li>
+    <li>
+       1 ≤ K ≤ 5
+    </li>
+</ul>
