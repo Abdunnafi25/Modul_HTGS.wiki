@@ -383,7 +383,7 @@ Terdapat sebuah fungsi f(x) = |Ax + B|. Di sini, |x| artinya nilai absolut dari 
 <h3>Contoh Masukan</h3>
 
 <pre>
-    1 1 1 1
+    1 1 2 1
 </pre>
 
 <h3>Contoh Keluaran</h3>
@@ -411,5 +411,44 @@ nilai yang perlu dicari f(f(1)) = f(2) =** 3**
     </li>
     <li>
        1 ≤ K ≤ 5
+    </li>
+</ul>
+
+### 2. Konversi Bilangan Biner
+<h3>Deskripsi</h3>
+
+<p>
+Buatlah sebuah program dengan fungsi rekursif untuk mengkonversi bilangan desimal ke bilangan biner
+</p>
+
+<h3>Format Masukan</h3>
+
+<p>
+    Sebuah baris berisi berisi sebuah bilangan bulat N.
+</p>
+
+<h3>Format Keluaran</h3>
+
+<p>
+    Sebuah baris berisi representasi biner dari N tanpa leading zero.
+</p>
+
+<h3>Contoh Masukan</h3>
+
+<pre>
+    11
+</pre>
+
+<h3>Contoh Keluaran</h3>
+
+<pre>
+    1011
+</pre>
+
+<h3>Batasan</h3>
+
+<ul>
+    <li>
+       1 ≤ N ≤ 1.000.000.000
     </li>
 </ul>
