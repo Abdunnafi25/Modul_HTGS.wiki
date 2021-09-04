@@ -224,7 +224,7 @@ Macam-macam:
 
 
 ## Referensi
-https://www.duniailkom.com/tutorial-belajar-c-plus-plus-pengertian-bahasa-pemrograman-c-plus-plus/
-https://www.learn-cpp.org/en/Variables_and_Types
-https://www.petanikode.com/cpp-input-output/
+https://www.duniailkom.com/tutorial-belajar-c-plus-plus-pengertian-bahasa-pemrograman-c-plus-plus/ <br>
+https://www.learn-cpp.org/en/Variables_and_Types <br>
+https://www.petanikode.com/cpp-input-output/ <br>
 
